@@ -137,30 +137,10 @@ Backend:
 Database:
 • Microsoft SQL Server
 
-📂 PROJECT STRUCTURE
-
-Dispatch Monitoring System
-
-├── Dashboard
-├── Inward Tapal Module
-│   ├── Add Inward Tapal
-│   ├── Edit Inward Tapal
-│   └── View Inward Tapals
-├── Outward Tapal Module
-│   ├── Add Outward Tapal
-│   ├── Edit Outward Tapal
-│   └── View Outward Tapals
-├── Tracking Module
-├── Reports Module
-├── Division Wise Access
-├── Database
-└── Authentication System
 
 📸 SYSTEM OUTPUTS
 
 Dashboard Screenshot
-
-(Add Screenshot Here)
 
 Inward Tapal Management
 
